@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ПР №11 — Завдання 2</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <style type="text/css">
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: linen;
+      padding: 20px;
+    }
+    .row {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .col {
+      flex: 1 1 calc(25% - 12px);
+      min-width: 200px;
+      background-color: lavender;
+      border: 2px solid royalblue;
+      padding: 12px;
+      box-sizing: border-box;
+    }
+    @media screen and (max-width: 480px) and (min-width: 480px) {
+      .col {
+        flex: 1 1 calc(50% - 12px);
+        min-width: 140px;
+      }
+    }
+    @media screen and (max-width: 479px) {
+      .col {
+        flex: 1 1 100%;
+        min-width: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="row">
+    <div class="col">
+      <h3>Experience</h3>
+      <p>After the first 50 completed projects to make a mistake with the deadlines almost unreal.</p>
+    </div>
+    <div class="col">
+      <h3>Communication</h3>
+      <p>After the first 50 completed projects to make a mistake with the deadlines almost unreal.</p>
+    </div>
+    <div class="col">
+      <h3>Responsibility</h3>
+      <p>After the first 50 completed projects to make a mistake with the deadlines almost unreal.</p>
+    </div>
+    <div class="col">
+      <h3>Dead Lines</h3>
+      <p>After the first 50 completed projects to make a mistake with the deadlines almost unreal.</p>
+    </div>
+  </div>
+
+  <p style="text-align: center; margin-top: 20px;">
+    <a href="../index.html">На головну</a> | Автор: Khandus K | <time>02-12-2026</time>
+  </p>
+
+</body>
+</html>

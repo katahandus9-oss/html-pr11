@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Картинна галерея — Варіант 22 (ПР №11)</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <style type="text/css">
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: linen;
+      color: #171717;
+    }
+    header {
+      background-color: slateblue;
+      color: #ffffff;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    nav {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 24px auto;
+      padding: 0 16px;
+      box-sizing: border-box;
+    }
+    .gallery-grid {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .art-card {
+      flex: 1 1 calc(33.333% - 16px);
+      min-width: 240px;
+      background-color: lavender;
+      border: 2px solid royalblue;
+      padding: 14px;
+      box-sizing: border-box;
+      text-align: center;
+    }
+    .art-preview {
+      width: 150px;
+      height: 150px;
+      margin: 0 auto 12px;
+      border-radius: 50%;
+      border: 3px solid indianred;
+      object-fit: cover;
+      display: block;
+      background-color: thistle;
+    }
+    footer {
+      background-color: slategray;
+      color: #ffffff;
+      text-align: center;
+      padding: 16px;
+      margin-top: 30px;
+    }
+    @media screen and (max-width: 900px) {
+      .art-card {
+        flex: 1 1 calc(50% - 16px);
+      }
+    }
+    @media screen and (max-width: 560px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .art-card {
+        flex: 1 1 100%;
+        min-width: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <strong>Галерея «Світло та Форма»</strong>
+    <nav>
+      <a href="../index.html">Головна</a>
+      <a href="index1.html">Завдання 1</a>
+      <a href="cols11.html">Завдання 2</a>
+      <a href="team11.html">Завдання 3</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 style="text-align: center;">Сайт-візитка картинної галереї</h1>
+    <p style="text-align: center;">Адаптивний контент під різні розміри екрану (варіант №22).</p>
+
+    <div class="gallery-grid">
+      <article class="art-card">
+        <img class="art-preview" src="../img/mona-lisa.jpg" alt="Мона Ліза">
+        <h3>Мона Ліза</h3>
+        <p>Мона Ліза — відомий портрет роботи Леонардо да Вінчі з м'яким світлотіньовим переходом.</p>
+        <a href="../index.html">Перейти до розділів</a>
+      </article>
+      <article class="art-card">
+        <img class="art-preview" src="../img/starry-night.jpg" alt="Зоряна ніч">
+        <h3>Зоряна ніч</h3>
+        <p>Зоряна ніч — знакова картина Вінсента ван Гога з динамікою ліній і насиченою палітрою.</p>
+        <a href="cols11.html">Переглянути сітку</a>
+      </article>
+      <article class="art-card">
+        <img class="art-preview" src="../img/girl-with-pearl.jpg" alt="Дівчина з перловою сережкою">
+        <h3>Дівчина з перловою сережкою</h3>
+        <p>Дівчина з перловою сережкою — відомий твір Яна Вермера з акцентом на світло та лаконічний фон.</p>
+        <a href="team11.html">Переглянути команду</a>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    Автор: Khandus K | КН24, СТФК НУХТ | Варіант №22 — Сайт-візитка картинної галереї | <time>02-12-2026</time>
+  </footer>
+
+</body>
+</html>
